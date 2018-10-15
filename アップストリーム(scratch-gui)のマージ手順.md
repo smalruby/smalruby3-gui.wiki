@@ -32,9 +32,11 @@ $ npm run start
      - Cat-Flying
      - Gobo
      - Pico
+     - Pico Walking
      - Nano
      - Tera
      - Giga
+     - Giga Walking
 
 を確認します。あとは、適当に命令ブロックを配置後、Rubyタブを表示してRubyコードに変換されることを確認します。
 
