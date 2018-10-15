@@ -71,4 +71,4 @@ smalrubyにマッチしたのが削除されたコードであれば、マージ
 これまでミスったもの
 
 - src/components/menu-bar/menu-bar.jsx
-   - ｀{'scratch-cat'}｀ がもとにもどたった
+   - `{'scratch-cat'}` がもとにもどたった
