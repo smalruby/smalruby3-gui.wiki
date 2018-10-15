@@ -37,6 +37,7 @@ Ran all test suites matching /test[\/]unit/i.
 (上記のようにすべてpassedと表示されればOKです)
 
 $ npm run clean && $(npm bin)/webpack --colors --bail
+(エラーなく終了すればOKです)
 ```
 
 以上でマージ作業は完了です。
