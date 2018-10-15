@@ -29,7 +29,7 @@ $ npm run start
  - メニューバーに `意見を送る` のボタンがないこと
  - スプライトの一覧に以下が存在しないこと (ブラウザの検索機能で確認することを推奨)
      - Cat
-     - Cat-Fly
+     - Cat-Flying
      - Gobo
      - Pico
      - Nano
