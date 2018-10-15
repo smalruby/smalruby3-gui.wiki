@@ -17,16 +17,44 @@ $ git pull scratch develop
 ```
 ここで、コンフリクトが発生すれば解消します。
 
-（任意）コンフリクトを解消した後、以下のコマンドでSmalruby3を起動します。
+コンフリクトを解消した後、以下のコマンドでSmalruby3を起動します。ダイアログが表示されることなくエディタが表示されること、左上と右上にスクラッチの名前やロゴがないことを確認します。あとは、適当に命令ブロックを配置後、Rubyタブを表示してRubyコードに変換されることを確認します。
 ```
 $ npm install
 $ npm run start
 ```
-（任意）プログラムが正常に動作していることを確認した後、テストを実行します。
+テストを実行します。(これが失敗していると、結局 TravisCI による自動ビルドでエラーになります)
 ```
-$ npm run test
+$ npm run test:lint
+✖ 54 problems (0 errors, 54 warnings)
+(上記のようにエラーが0 errorsであれば OK です。そうでなければ、エラーを解消する)
+
+$ npm run test:unit
+Test Suites: 17 passed, 17 total
+Tests:       2 skipped, 88 passed, 90 total
+Snapshots:   7 passed, 7 total
+Time:        29.424s
+Ran all test suites matching /test[\/]unit/i.
+(上記のようにすべてpassedと表示されればOKです)
+
+$ npm run clean && $(npm bin)/webpack --colors --bail
 ```
+
 以上でマージ作業は完了です。
+
+修正内容をGitHubにpushしてPRを作ります。
+
+```
+$ git checkout -b merge/scratch-gui
+$ git push origin merge/scratch-gui
+```
+
+https://github.com/<ユーザ名>/smalruby3-guiにアクセスして、https://github.com/scratch/smalruby3-gui の develop ブランチへのPRを作成する。
+
+ - タイトル: scratch guiをマージしました
+ - 内容: もし概要があればなにか追記する。空でもOK
+ - 実例: https://github.com/smalruby/smalruby3-gui/pull/43
+
+slack ( https://smalruby3.slack.com/messages/CAAA9Q9EJ/ )で @kouji に `マージ依頼: <PRのURL>`　を送る。
 
 ## レビュー観点
 
