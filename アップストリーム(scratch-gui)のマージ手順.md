@@ -3,17 +3,18 @@
 ### 初期設定
 初めてマージ作業をする場合は以下のコマンドを実行して下さい。
 ```
-$ git remote add scratch https://github.com/LLK/scratch-gui.git
+$ git remote add scratch-gui https://github.com/LLK/scratch-gui.git
 ```
 以下のコマンドで、設定を確認することができます。
 ```
 $ git remote -v
-scratch	https://github.com/LLK/scratch-gui.git (fetch)
-scratch	https://github.com/LLK/scratch-gui.git (push)
+scratch-gui	https://github.com/LLK/scratch-gui.git (fetch)
+scratch-gui	https://github.com/LLK/scratch-gui.git (push)
 ```
 ### マージ方法
+
 ```
-$ git pull scratch develop
+$ git pull scratch-gui develop
 ```
 ここで、コンフリクトが発生すれば解消します。
 
