@@ -55,7 +55,7 @@ $ npm run start
 ```
 $ npm run test:lint
 ✖ 54 problems (0 errors, 54 warnings)
-(上記のようにエラーが0 errorsであれば OK です。そうでなければ、エラーを解消する)
+(上記のようにエラーが0 errorsであれば OK です。warnings は無視できます。エラーがあればそれを解消します)
 
 $ npm run test:unit
 Test Suites: 17 passed, 17 total
