@@ -18,6 +18,11 @@ $ git pull scratch-gui develop
 ```
 ここで、コンフリクトが発生すれば解消します。
 
+コンフリクト以外にも、以下の点に注意して変更点を確認し、必要であれば修正します。
+
+ - src/components/browser-modal/browser-modal.jsx
+     - これは Scratch が対応していないブラウザで、Scratchのサイトにアクセスしたときのエラー画面です。 Scratch を Smalruby に置換して、さらに FAQ へのリンクなどがあれば、 Smalruby は Scratch をベースにしているため、 Scratch の FAQ を確認してほしい旨を明記します。
+
 コンフリクトを解消した後、以下のコマンドでSmalruby3を起動します。
 
 ```
