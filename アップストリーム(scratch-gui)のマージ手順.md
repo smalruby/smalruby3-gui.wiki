@@ -20,6 +20,8 @@ $ git pull scratch-gui develop
 
 コンフリクト以外にも、以下の点に注意して変更点を確認し、必要であれば修正します。
 
+ - README.md
+    - 変更点をよく確認して、 Scratch の記述を Smalruby に変更する。なにが追加されるか予測できないため、不安であれば追加されたものをまるごと消すこと。
  - src/components/browser-modal/browser-modal.jsx
      - これは Scratch が対応していないブラウザで、Scratchのサイトにアクセスしたときのエラー画面です。 Scratch を Smalruby に置換して、さらに FAQ へのリンクなどがあれば、 Smalruby は Scratch をベースにしているため、 Scratch の FAQ を確認してほしい旨を明記します。
  - src/lib/default-project/index.js
