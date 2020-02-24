@@ -1,4 +1,8 @@
-# アップストリーム(https://github.com/LLK/scratch-gui.git )のdevelopブランチをマージする手順
+# 本家Scratchのdevelopブランチのマージ手順
+
+アップストリーム(https://github.com/LLK/scratch-gui.git )のdevelopブランチをマージする手順を説明します。
+
+おおむね2週間に1回程度行うといいでしょう。
 
 ## 手順
 
