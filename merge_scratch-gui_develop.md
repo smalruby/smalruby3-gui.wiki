@@ -1,3 +1,5 @@
+# アップストリーム(https://github.com/LLK/scratch-gui.git )のdevelopブランチをマージする手順
+
 ## 手順
 
 ### 初期設定
