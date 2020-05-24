@@ -85,7 +85,7 @@ $ npm run clean && $(npm bin)/webpack --colors --bail
 ```
 $ git checkout -b merge/scratch-gui
 $ git add .
-$ git commit -m "merged scratch-gui."
+$ git commit
 $ git push origin merge/scratch-gui
 ```
 
