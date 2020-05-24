@@ -91,9 +91,9 @@ $ git push origin merge/scratch-gui
 
 https://github.com/<ユーザ名>/smalruby3-guiにアクセスして、https://github.com/scratch/smalruby3-gui の develop ブランチへのPRを作成する。
 
- - タイトル: scratch guiをマージしました
+ - タイトル: Merge/scratch gui
  - 内容: もし概要があればなにか追記する。空でもOK
- - 実例: https://github.com/smalruby/smalruby3-gui/pull/43
+ - 実例: https://github.com/smalruby/smalruby3-gui/pull/241
 
 slack ( https://smalruby3.slack.com/messages/CAAA9Q9EJ/ )で @kouji に `マージ依頼: <PRのURL>`　を送る。
 
