@@ -92,7 +92,7 @@ smalruby3-guiの最新に追従する。
 git merge origin/develop
 ここでコンフリクトを解消する。
 
- - package-lock.json: HEADじゃないほう (merge先)
+ - package-lock.json: 修正せずに package.json を修正後に npm install で解消できる
  - src/containers/library-item.jsx: HEAD
  - test/integration/costumes.test.js: HEAD
 
