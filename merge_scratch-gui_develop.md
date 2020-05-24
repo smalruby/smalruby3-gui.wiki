@@ -23,7 +23,7 @@ scratch-gui	https://github.com/LLK/scratch-gui.git (push)
 $ git fetch -p scratch-gui
 $ git checkout develop
 $ git pull --rebase
-$ git pull scratch-gui develop
+$ git merge scratch-gui/develop
 ```
 ここで、コンフリクトが発生すれば解消します。
 
