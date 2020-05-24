@@ -20,9 +20,9 @@ scratch-gui	https://github.com/LLK/scratch-gui.git (push)
 ### マージ方法
 
 ```
-$ git fetch -p scratch-gui
 $ git checkout develop
 $ git pull --rebase
+$ git fetch -p scratch-gui
 $ git merge scratch-gui/develop
 ```
 ここで、コンフリクトが発生すれば解消します。
