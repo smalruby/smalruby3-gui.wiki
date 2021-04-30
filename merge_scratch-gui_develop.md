@@ -25,7 +25,8 @@ $ git pull --rebase
 $ git fetch -p scratch-gui
 $ git merge scratch-gui/develop
 ```
-ここで、コンフリクトが発生すれば解消します。
+
+ここで、コンフリクトが発生するので解消します。
 
 コンフリクト以外にも、以下の点に注意して変更点を確認し、必要であれば修正します。
 
