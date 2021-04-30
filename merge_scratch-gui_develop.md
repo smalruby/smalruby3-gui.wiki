@@ -6,7 +6,7 @@
 
 ## 手順
 
-### 初期設定
+### 初期設定 (最初の1回だけ)
 初めてマージ作業をする場合は以下のコマンドを実行して下さい。
 ```
 $ git remote add scratch-gui https://github.com/LLK/scratch-gui.git
