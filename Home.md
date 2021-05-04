@@ -1,8 +1,8 @@
 Welcome to the smalruby3-gui wiki!
 
-## 機能拡張
+## 拡張機能
 
- - [[メッシュ機能拡張|Mesh]]
+ - [[メッシュ拡張機能|Mesh]]
 
 ## 開発者向け情報
 
