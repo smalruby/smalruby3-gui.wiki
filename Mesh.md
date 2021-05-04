@@ -38,9 +38,7 @@
 
 ## 通信要件
 
-この拡張機能は [SkyWay](https://webrtc.ecl.ntt.com/) というサービスを利用してネットワークやインターネットを利用した複数のスモウルビー間の通信を実現しています。
-
-そのため、この拡張機能を利用するためには以下の SkyWay の通信要件を満たす必要があります。
+この拡張機能は [SkyWay](https://webrtc.ecl.ntt.com/) というサービスを利用しているため、以下の SkyWay の通信要件を満たす必要があります。
 
 [SkyWay サポート > FAQ > SkyWayの仕様: SkyWayの通信要件について教えて下さい](https://support.skyway.io/hc/ja/articles/115002273767-SkyWay%E3%81%AE%E9%80%9A%E4%BF%A1%E8%A6%81%E4%BB%B6%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%E6%95%99%E3%81%88%E3%81%A6%E4%B8%8B%E3%81%95%E3%81%84) より
 
