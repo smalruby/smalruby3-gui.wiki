@@ -3,7 +3,7 @@ Welcome to the smalruby3-gui wiki!
 ## 拡張機能
 
  - [[メッシュ拡張機能|Mesh]]
- - [[Microbit More]]
+ - [[Microbit More拡張機能|Microbit More]]
 
 ## 開発者向け情報
 
