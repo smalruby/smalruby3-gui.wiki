@@ -60,4 +60,9 @@ Chromebookをお使いの方は、以下の手順でOKです。
 LEDの制御です。左(青)、右(赤)のLEDを点灯させたり、消灯させたりできます。
 LEDの色は自由です。左をStuduinoの **A0ポート**、右をStuduinoの **A1ポート** に接続すれば緑でも白でもかまいません。
 
+## プログラム例
+
+![1](assets/smalrubot_s1_ex_control.png)
+
+![2](assets/smalrubot_s1_ex_line_tracer.png)
 
