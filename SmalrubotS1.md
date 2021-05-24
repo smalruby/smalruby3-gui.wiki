@@ -27,3 +27,5 @@ Chromebookをお使いの方は、以下の手順でOKです。
 
 ## 機能
 
+![スモウルボットS1のブロック](assets/smalrubot_s1_blocks.png)
+
