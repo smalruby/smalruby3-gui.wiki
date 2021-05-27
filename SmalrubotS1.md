@@ -13,7 +13,7 @@ Windows / Mac をお使いの方は、[Arduino環境設定手順書](https://www
 Chromebookをお使いの方は、以下の手順でOKです。
 
  - LINUX (ベータ版)を有効化
- - [Studuino用スモウルビーのプログラムの最新版](https://github.com/smalruby/smalrubot/releases)をダウンロードして、 upload.sh と sr_studu.ino.hex を LINUX ファイルにコピー
+ - [Studuino用スモウルビーのプログラムの最新版](https://github.com/smalruby/smalrubot/releases)をダウンロードして、 それに含まれる upload.sh と sr_studu.ino.hex を LINUX ファイルにコピー
  - ChromebookにStuduinoを接続
      - 表示されたメッセージの下部の「LINUXに接続」を選択
  - LINUXを起動
