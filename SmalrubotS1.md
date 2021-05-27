@@ -17,7 +17,7 @@ Chromebookをお使いの方は、以下の手順でOKです。
  - ChromebookにStuduinoを接続
      - 表示されたメッセージの下部の「LINUXに接続」を選択
  - LINUXを起動
- - ./upload.sh を実行
+ - `sh upload.sh` を実行
 
 ### スモウルボットの組み立て
 
