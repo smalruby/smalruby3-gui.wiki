@@ -21,12 +21,12 @@ Welcome to the smalruby3-gui wiki!
 | Makey Makey | ? | ? |
 | micro:bit | ? | ▲ |
 | LEGO MINDSTORMS EV3 | ? | ? |
-| LEGO BOOST | ○ | ☓ [#290](#290) |
+| LEGO BOOST | ○ | ☓ [#290](https://github.com/smalruby/smalruby3-gui/issues/290) |
 | LEGO Education WeDo 2.0 | ? | ? |
 | Go Direct Force & Acceleration | ? | ? |
 | メッシュ | ? | ? |
 | スモウルボットS1 | ? | ? |
-| micro:bit MORE v0.4.3 | ? | ? |
+| micro:bit MORE v0.4.3 | ? | ×  |
 
 ## 拡張機能
 
