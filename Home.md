@@ -26,7 +26,7 @@ Welcome to the smalruby3-gui wiki!
 | Go Direct Force & Acceleration | ? | ? |
 | メッシュ | ? | ? |
 | スモウルボットS1 | ? | ? |
-| micro:bit MORE v0.4.3 | ? | ×  |
+| micro:bit MORE v0.4.3 | ? | ☓ [#289](https://github.com/smalruby/smalruby3-gui/issues/289) |
 
 ## 拡張機能
 
