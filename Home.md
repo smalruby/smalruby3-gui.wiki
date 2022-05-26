@@ -6,7 +6,7 @@ Welcome to the smalruby3-gui wiki!
 | --- | --- | --- |
 | 動き | ○ | ○ |
 | ... | ☓ | ▲ |
-| LEGO BOOST | ○ | ☓ [[#290]] |
+| LEGO BOOST | ○ | ☓ [#290](https://github.com/smalruby/smalruby3-gui/issues/290) |
 
 ## 拡張機能
 
