@@ -11,7 +11,7 @@
 | 演算 | ○ | ? |
 | 変数 | ○ | ○ |
 | ブロック定義 | ○ | ○ |
-| 音楽 | ? | ? |
+| 音楽 | ○ | ? |
 | ペン | ? | ? |
 | ビデオモーションセンサー | ? | ☓ [#286](https://github.com/smalruby/smalruby3-gui/issues/286) |
 | 音声合成 | ? | ☓ [#287](https://github.com/smalruby/smalruby3-gui/issues/287) |
