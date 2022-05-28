@@ -2,7 +2,7 @@ Welcome to the smalruby3-gui wiki!
 
 ## 機能
 
-- [[命令ブロックとRubyの対応状況]]
+- [[命令ブロックとRubyの対応]]
 
 ## 拡張機能
 
