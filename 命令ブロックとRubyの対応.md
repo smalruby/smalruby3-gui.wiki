@@ -15,7 +15,7 @@
 | ペン | ○ | ? |
 | ビデオモーションセンサー | ○ | ☓ [#286](https://github.com/smalruby/smalruby3-gui/issues/286) |
 | 音声合成 | ○ | ☓ [#287](https://github.com/smalruby/smalruby3-gui/issues/287) |
-| 翻訳 | ○ | ? |
+| 翻訳 | ○ | ☓ |
 | Makey Makey | ○ | ☓ [#288](https://github.com/smalruby/smalruby3-gui/issues/288) |
 | micro:bit | ○ | ○ |
 | LEGO MINDSTORMS EV3 | ○ | △ |
