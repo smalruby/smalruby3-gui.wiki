@@ -1,6 +1,8 @@
 Welcome to the smalruby3-gui wiki!
 
-## 対応している命令ブロック
+## 機能
+
+- [[命令ブロックとRubyの対応状況]]
 
 | カテゴリ | コード→Ruby | Ruby→コード |
 | --- | --- | --- |
