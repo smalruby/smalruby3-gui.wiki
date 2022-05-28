@@ -1,3 +1,5 @@
+## 対応状況の一覧
+
 | カテゴリ | コード→Ruby | Ruby→コード |
 | --- | --- | --- |
 | 動き | ○ | ○ |
@@ -24,3 +26,50 @@
 | スモウルボットS1 | ○ | ○ |
 | micro:bit MORE v0.4.3 | ○ | ☓ [#289](https://github.com/smalruby/smalruby3-gui/issues/289) |
 
+## 命令の一覧
+
+### 動き
+
+### 見た目
+
+### 音
+
+### イベント
+
+### 制御
+
+### 調べる
+
+### 演算
+
+### 変数
+
+### ブロック定義
+
+### 音楽
+
+### ペン
+
+### ビデオモーションセンサー
+
+### 音声合成
+
+### 翻訳
+
+### Makey Makey
+
+### micro:bit
+
+### LEGO MINDSTORMS EV3
+
+### LEGO BOOST
+
+### LEGO Education WeDo 2.0
+
+### Go Direct Force & Acceleration
+
+### メッシュ
+
+### スモウルボットS1
+
+### micro:bit MORE v0.4.3
