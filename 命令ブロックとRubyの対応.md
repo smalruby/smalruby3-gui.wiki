@@ -14,7 +14,7 @@
 | 音楽 | ○ | ? |
 | ペン | ○ | ? |
 | ビデオモーションセンサー | ○ | ☓ [#286](https://github.com/smalruby/smalruby3-gui/issues/286) |
-| 音声合成 | ? | ☓ [#287](https://github.com/smalruby/smalruby3-gui/issues/287) |
+| 音声合成 | ○ | ☓ [#287](https://github.com/smalruby/smalruby3-gui/issues/287) |
 | 翻訳 | ? | ? |
 | Makey Makey | ○ | ☓ [#288](https://github.com/smalruby/smalruby3-gui/issues/288) |
 | micro:bit | ○ | ○ |
