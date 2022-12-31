@@ -30,12 +30,12 @@ $ git merge scratch-gui/develop
 
 コンフリクト以外にも、以下の点に注意して変更点を確認し、必要であれば修正します。
 
- - README.md
-    - 変更点をよく確認して、 Scratch の記述を Smalruby に変更する。なにが追加されるか予測できないため、不安であれば追加されたものをまるごと消すこと。
- - package-lock.json
-    - このファイルそのものは修正しない。packages.json を修正後、 npm install でコンフリクトを解消できる
- - src/components/browser-modal/browser-modal.jsx
-     - これは Scratch が対応していないブラウザで、Scratchのサイトにアクセスしたときのエラー画面です。 Scratch を Smalruby に置換して、さらに FAQ へのリンクなどがあれば、 Smalruby は Scratch をベースにしているため、 Scratch の FAQ を確認してほしい旨を明記します。
+- README.md
+  - 変更点をよく確認して、 Scratch の記述を Smalruby に変更する。なにが追加されるか予測できないため、不安であれば追加されたものをまるごと消すこと。
+- package-lock.json
+  - このファイルそのものは修正しない。packages.json を修正後、 npm install でコンフリクトを解消できる
+- src/components/browser-modal/browser-modal.jsx
+  - これは Scratch が対応していないブラウザで、Scratchのサイトにアクセスしたときのエラー画面です。 Scratch を Smalruby に置換して、さらに FAQ へのリンクなどがあれば、 Smalruby は Scratch をベースにしているため、 Scratch の FAQ を確認してほしい旨を明記します。
  - src/lib/default-project/index.js
      - これはデフォルトのプロジェクトの情報です。Scratch Catは使えないため、 Cat 2の画像を使っています。Scratch Catに修正が入るたびにコンフリクトします。元通り `import costume1 from '!raw-loader!./01ae57fd339529445cb890978ef8a054.svg';` を使うようにすればだいたい大丈夫です。
 
@@ -92,7 +92,7 @@ $ git commit -m "feat: merged scratch-gui `git log --pretty=format:"%h" -n 1 scr
 $ git push origin merge/scratch-gui
 ```
 
-https://github.com/<ユーザ名>/smalruby3-guiにアクセスして、https://github.com/scratch/smalruby3-gui の develop ブランチへのPRを作成する。ここで間違って LLK/scratch-gui にPRを作成しないこと。
+https://github.com/<ユーザ名>/smalruby3-guiにアクセスして、https://github.com/smalruby/smalruby3-gui の develop ブランチへのPRを作成する。ここで間違って LLK/scratch-gui にPRを作成しないこと。
 
  - タイトル: `feat: merged scratch-gui %scratch-guiの最終コミットID%`
    - コミットログのまま
