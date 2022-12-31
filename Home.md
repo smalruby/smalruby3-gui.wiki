@@ -2,7 +2,8 @@ Welcome to the smalruby3-gui wiki!
 
 ## 機能
 
-- [[命令ブロックとRubyの対応]]
+- [スモウルビーの基本的なブロックとRubyの命令との対応](https://github.com/smalruby/smalruby.app/wiki/Japanese-Mapping-between-the-basic-blocks-and-Ruby)
+- [スモウルビーの拡張機能のブロックとRubyの命令との対応](https://github.com/smalruby/smalruby.app/wiki/Japanese-Mapping-between-the-extension-blocks-and-Ruby)
 
 ## 拡張機能
 
