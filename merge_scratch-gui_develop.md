@@ -77,7 +77,7 @@ Time:        29.424s
 Ran all test suites matching /test[\/]unit/i.
 (上記のようにすべてpassedと表示されればOKです)
 
-$ npm run clean && $(npm bin)/webpack --colors --bail
+$ npm run build
 (エラーなく終了すればOKです)
 ```
 
@@ -88,14 +88,15 @@ $ npm run clean && $(npm bin)/webpack --colors --bail
 ```
 $ git checkout -b merge/scratch-gui
 $ git add .
-$ git commit
+$ git commit -m "feat: merged scratch-gui `git log --pretty=format:"%h" -n 1 scratch-gui/develop`"
 $ git push origin merge/scratch-gui
 ```
 
-https://github.com/<ユーザ名>/smalruby3-guiにアクセスして、https://github.com/scratch/smalruby3-gui の develop ブランチへのPRを作成する。
+https://github.com/<ユーザ名>/smalruby3-guiにアクセスして、https://github.com/scratch/smalruby3-gui の develop ブランチへのPRを作成する。ここで間違って LLK/scratch-gui にPRを作成しないこと。
 
- - タイトル: Merge/scratch gui
- - 内容: もし概要があればなにか追記する。空でもOK
+ - タイトル: `feat: merged scratch-gui %scratch-guiの最終コミットID%`
+   - コミットログのまま
+ - 内容: 空でOK。もしコンフリクトを解消するときに重要な修正をした場合は記述すること。
  - 実例: https://github.com/smalruby/smalruby3-gui/pull/241
 
 slack ( https://smalruby3.slack.com/messages/CAAA9Q9EJ/ )で @kouji に `マージ依頼: <PRのURL>`　を送る。
