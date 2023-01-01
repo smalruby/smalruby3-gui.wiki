@@ -88,13 +88,13 @@ $ npm run build
 ```
 $ git checkout -b merge/scratch-gui
 $ git add .
-$ git commit -m "feat: merged scratch-gui `git log --pretty=format:"%h" -n 1 scratch-gui/develop`"
+$ git commit -m "feat: merge scratch-gui LLK/scratch-gui@`git log --pretty=format:"%h" -n 1 scratch-gui/develop`"
 $ git push origin merge/scratch-gui
 ```
 
 https://github.com/<ユーザ名>/smalruby3-guiにアクセスして、https://github.com/smalruby/smalruby3-gui の develop ブランチへのPRを作成する。ここで間違って LLK/scratch-gui にPRを作成しないこと。
 
- - タイトル: `feat: merged scratch-gui %scratch-guiの最終コミットID%`
+ - タイトル: `feat: merge scratch-gui LLK/scratch-gui@%scratch-guiの最終コミットID%`
    - コミットログのまま
  - 内容: 空でOK。もしコンフリクトを解消するときに重要な修正をした場合は記述すること。
  - 実例: https://github.com/smalruby/smalruby3-gui/pull/241
