@@ -1,6 +1,6 @@
 # 本家Scratchのdevelopブランチのマージ手順
 
-アップストリーム(https://github.com/LLK/scratch-gui.git )のdevelopブランチをマージする手順を説明します。
+アップストリーム( https://github.com/scratchfoundation/scratch-gui.git )のdevelopブランチをマージする手順を説明します。
 
 おおむね2週間に1回程度行うといいでしょう。
 
@@ -9,13 +9,13 @@
 ### 初期設定 (最初の1回だけ)
 初めてマージ作業をする場合は以下のコマンドを実行して下さい。
 ```
-$ git remote add scratch-gui https://github.com/LLK/scratch-gui.git
+$ git remote add scratch-gui https://github.com/scratchfoundation/scratch-gui.git
 ```
 以下のコマンドで、設定を確認することができます。
 ```
 $ git remote -v
-scratch-gui	https://github.com/LLK/scratch-gui.git (fetch)
-scratch-gui	https://github.com/LLK/scratch-gui.git (push)
+scratch-gui	https://github.com/scratchfoundation/scratch-gui.git (fetch)
+scratch-gui	https://github.com/scratchfoundation/scratch-gui.git (push)
 ```
 ### マージ方法
 
@@ -88,13 +88,13 @@ $ npm run build
 ```
 $ git checkout -b merge/scratch-gui
 $ git add .
-$ git commit -m "feat: merge scratch-gui LLK/scratch-gui@`git log --pretty=format:"%h" -n 1 scratch-gui/develop`"
+$ git commit -m "feat: merge scratch-gui scratchfoundation/scratch-gui@`git log --pretty=format:"%h" -n 1 scratch-gui/develop`"
 $ git push origin merge/scratch-gui
 ```
 
-https://github.com/<ユーザ名>/smalruby3-guiにアクセスして、https://github.com/smalruby/smalruby3-gui の develop ブランチへのPRを作成する。ここで間違って LLK/scratch-gui にPRを作成しないこと。
+https://github.com/<ユーザ名>/smalruby3-guiにアクセスして、https://github.com/smalruby/smalruby3-gui の develop ブランチへのPRを作成する。ここで間違って scratchfoundation/scratch-gui にPRを作成しないこと。
 
- - タイトル: `feat: merge scratch-gui LLK/scratch-gui@%scratch-guiの最終コミットID%`
+ - タイトル: `feat: merge scratch-gui scratchfoundation/scratch-gui@%scratch-guiの最終コミットID%`
    - コミットログのまま
  - 内容: 空でOK。もしコンフリクトを解消するときに重要な修正をした場合は記述すること。
  - 実例: https://github.com/smalruby/smalruby3-gui/pull/241
