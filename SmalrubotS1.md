@@ -1,3 +1,7 @@
+> **This wiki has moved.** The documentation is now in [docs/ of smalruby3-editor](https://github.com/smalruby/smalruby3-editor/tree/develop/docs). For Mesh v2, see [docs/extension-mesh-v2](https://github.com/smalruby/smalruby3-editor/tree/develop/docs/extension-mesh-v2).
+>
+> **この wiki は移りました。** 説明は [smalruby3-editor の docs/](https://github.com/smalruby/smalruby3-editor/tree/develop/docs) にあります。メッシュ v2 は [docs/extension-mesh-v2](https://github.com/smalruby/smalruby3-editor/tree/develop/docs/extension-mesh-v2) をご覧ください。
+
 # スモウルボットS1拡張機能
 
 この拡張機能は[株式会社アーテックのStuduino](https://www.artec-kk.co.jp/studuino/ja/)をスモウルビーから使えるようにしたもので、LED、各種センサー、モーター、サーボモーターを使ったプログラムを作成できます。

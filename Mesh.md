@@ -1,3 +1,7 @@
+> **This wiki has moved.** The documentation is now in [docs/ of smalruby3-editor](https://github.com/smalruby/smalruby3-editor/tree/develop/docs). For Mesh v2, see [docs/extension-mesh-v2](https://github.com/smalruby/smalruby3-editor/tree/develop/docs/extension-mesh-v2).
+>
+> **この wiki は移りました。** 説明は [smalruby3-editor の docs/](https://github.com/smalruby/smalruby3-editor/tree/develop/docs) にあります。メッシュ v2 は [docs/extension-mesh-v2](https://github.com/smalruby/smalruby3-editor/tree/develop/docs/extension-mesh-v2) をご覧ください。
+
 # メッシュ拡張機能
 
 この拡張機能は [Scratch 1.4 の Mesh (英語)](https://en.scratch-wiki.info/wiki/Mesh) と同じ機能をスモウルビーでも使えるようにしたもので、同じネットワーク(※)にある複数のスモウルビー間で双方向にやりとりできる(双方向性のある)プログラムを作成できます。 (※インターネットを使います。別のネットワークのスモウルビー間でやりとりする方法は下の方に書いています)

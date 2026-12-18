@@ -1,3 +1,7 @@
+> **This wiki has moved.** The documentation is now in [docs/ of smalruby3-editor](https://github.com/smalruby/smalruby3-editor/tree/develop/docs). For Mesh v2, see [docs/extension-mesh-v2](https://github.com/smalruby/smalruby3-editor/tree/develop/docs/extension-mesh-v2).
+>
+> **この wiki は移りました。** 説明は [smalruby3-editor の docs/](https://github.com/smalruby/smalruby3-editor/tree/develop/docs) にあります。メッシュ v2 は [docs/extension-mesh-v2](https://github.com/smalruby/smalruby3-editor/tree/develop/docs/extension-mesh-v2) をご覧ください。
+
 # 本家Scratchのscratch-desktopブランチのマージ手順
 
 [本家Scratchのdevelopブランチのマージ手順の初期手順](merge_scratch-gui_develop#%E5%88%9D%E6%9C%9F%E8%A8%AD%E5%AE%9A) を行って、本家Scratchのレポジトリを手元に登録する。
